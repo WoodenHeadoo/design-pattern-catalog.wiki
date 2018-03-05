@@ -1,5 +1,5 @@
 1.
-**Topic Name**: method call in MVVM
+**Topic Name**: method call in MVVM  
 **Keywords**: view viewmodel call method applic code thread window work updat
 **Example Posts**:
 > How to call UI Controls method from ViewModel(MVVM)?
