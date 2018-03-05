@@ -1,27 +1,27 @@
 1.
-Topic Name: method call in MVVM
-Keywords: view viewmodel call method applic code thread window work updat
-Example Posts:
-How to call UI Controls method from ViewModel(MVVM)?
-Wpf MVVM button call method in view and view model also
-mvvm light : call method in viewmodel from view
-Where should data be loaded into the ViewModel
-Will the update method of an Observer be executed on the event dispatch thread
-Calling a Method in View's CodeBehind from ViewModel?
-Bind window closing event to an ICommand
-How to set Data Source In Crystal Report from View Model in MVVM pattern WPF Application
-Windows phone UI update from async function
-Run async method from Xaml
-Update ViewModel property from model MVVM UWP
-Catch exceptions in async loading of dialog viewmodel
-to show a dialog: what is the difference of use messageBox and create a view and a view model in MVVM pattern?
-Where should the data be stored in MVVM?
-Best practice for updating View when Model changes independently in MVVM Light
-ViewModel method doesn't return object
-Updating View while running loop inside another class?
-Running async methods from contructor or propertys
-Multiplethreading MVVM update value when Current Dispatcher is working
-Thread issue when closing a window
+**Topic Name**: method call in MVVM
+**Keywords**: view viewmodel call method applic code thread window work updat
+**Example Posts**:
+> How to call UI Controls method from ViewModel(MVVM)?
+> Wpf MVVM button call method in view and view model also
+> mvvm light : call method in viewmodel from view
+> Where should data be loaded into the ViewModel
+> Will the update method of an Observer be executed on the event dispatch thread
+> Calling a Method in View's CodeBehind from ViewModel?
+> Bind window closing event to an ICommand
+> How to set Data Source In Crystal Report from View Model in MVVM pattern WPF Application
+> Windows phone UI update from async function
+> Run async method from Xaml
+> Update ViewModel property from model MVVM UWP
+> Catch exceptions in async loading of dialog viewmodel
+> to show a dialog: what is the difference of use messageBox and create a view and a view model in MVVM pattern?
+> Where should the data be stored in MVVM?
+> Best practice for updating View when Model changes independently in MVVM Light
+> ViewModel method doesn't return object
+> Updating View while running loop inside another class?
+> Running async methods from contructor or propertys
+> Multiplethreading MVVM update value when Current Dispatcher is working
+> Thread issue when closing a window
 2.
 Topic Name: Hibernate entity mapping
 Keywords: entiti object class hibern load map tabl method queri work
