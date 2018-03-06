@@ -1,7 +1,10 @@
 1.
 **Topic Name**: method call in MVVM  
-**Keywords**: view viewmodel call method applic code thread window work updat
-**Example Posts**:
+
+**Keywords**: view viewmodel call method applic code thread window work updat  
+
+**Example Posts**:  
+
 > How to call UI Controls method from ViewModel(MVVM)?
 > Wpf MVVM button call method in view and view model also
 > mvvm light : call method in viewmodel from view
