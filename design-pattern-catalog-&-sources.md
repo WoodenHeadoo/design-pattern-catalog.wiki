@@ -114,7 +114,7 @@ Design Pattern Names:
 113. Name (Alias): decomposed capability    Source:15
 114. Name (Alias): decorator    Source:1, 6, 11, 12, 16
 115. Name (Alias): decoupled contract    Source:15
-116. Name (Alias): dependency injection    Source:16
+116. Name (Alias): dependency injection    Source:17
 117. Name (Alias): dependent mapping    Source:2
 118. Name (Alias): detour    Source:7
 119. Name (Alias): direct authentication    Source:15
@@ -177,14 +177,14 @@ Design Pattern Names:
 176. Name (Alias): gateway    Source:2
 177. Name (Alias): generic attribute access    Source:10
 178. Name (Alias): generic element    Source:14
-179. Name (Alias): grasp    Source:16
+179. Name (Alias): separated interface    Source:2
 180. Name (Alias): guaranteed delivery    Source:7
 181. Name (Alias): guarded suspension    Source:6
 182. Name (Alias): half-object plus protocol    Source:6
 183. Name (Alias): half-sync/half-async    Source:4, 6
 184. Name (Alias): head-body    Source:14
 185. Name (Alias): health endpoint monitoring    Source:9
-186. Name (Alias): hierarchical model view controller (hmvc)    Source:16
+186. Name (Alias): hierarchical model view controller (hmvc)    Source:18
 187. Name (Alias): idempotent capability    Source:15
 188. Name (Alias): idempotent receiver    Source:7
 189. Name (Alias): identity field    Source:2
@@ -255,17 +255,17 @@ Design Pattern Names:
 254. Name (Alias): microkernel    Source:3, 6
 255. Name (Alias): microservice deployment    Source:15
 256. Name (Alias): model view controller (model-view-controller, mvc)    Source:2, 3, 6, 16
-257. Name (Alias): model view presenter (model-view-presenter, mvp)    Source:16
-258. Name (Alias): model view viewmodel (model-view-viewmodel, mvvm)    Source:16
+257. Name (Alias): model view presenter (model-view-presenter, mvp)    Source:19
+258. Name (Alias): model view viewmodel (model-view-viewmodel, mvvm)    Source:20
 259. Name (Alias): money    Source:2
 260. Name (Alias): monitor object (thread-safe passive object)    Source:4, 6
 261. Name (Alias): monostate    Source:11
 262. Name (Alias): multi root document types    Source:14
 263. Name (Alias): multi-channel endpoint    Source:15
 264. Name (Alias): multiple document types    Source:14
-265. Name (Alias): multiton    Source:16
+265. Name (Alias): multiton    Source:21
 266. Name (Alias): non-agnostic context    Source:15
-267. Name (Alias): non-virtual interface (non virtual interface, nvi)    Source:16
+267. Name (Alias): non-virtual interface (non virtual interface, nvi)    Source:22
 268. Name (Alias): normalizer    Source:7
 269. Name (Alias): null object    Source:6, 11, 12, 16
 270. Name (Alias): object adapter    Source:6
@@ -277,7 +277,7 @@ Design Pattern Names:
 276. Name (Alias): optimistic offline lock    Source:2
 277. Name (Alias): optional container element    Source:14
 278. Name (Alias): page controller    Source:2, 6
-279. Name (Alias): page objects    Source:16
+279. Name (Alias): page objects    Source:23
 280. Name (Alias): parallel design    Source:14
 281. Name (Alias): partial acquisition    Source:5, 6
 282. Name (Alias): partial state deferral    Source:15
@@ -291,7 +291,7 @@ Design Pattern Names:
 290. Name (Alias): poll object    Source:8
 291. Name (Alias): polling consumer    Source:7
 292. Name (Alias): pooling    Source:5, 8
-293. Name (Alias): post/redirect/get (prg)    Source:16
+293. Name (Alias): post/redirect/get (prg)    Source:24
 294. Name (Alias): presentation-abstraction-control (presentation abstraction control, pac)    Source:3, 6
 295. Name (Alias): priority queue    Source:9
 296. Name (Alias): private class data    Source:12
@@ -323,7 +323,7 @@ Design Pattern Names:
 322. Name (Alias): remote procedure invocation    Source:7
 323. Name (Alias): remoting error    Source:8
 324. Name (Alias): replicated component group    Source:6
-325. Name (Alias): repository    Source:16
+325. Name (Alias): repository    Source:2
 326. Name (Alias): request-reply    Source:7
 327. Name (Alias): requestor    Source:6, 8
 328. Name (Alias): resequencer    Source:7
@@ -418,7 +418,7 @@ Design Pattern Names:
 417. Name (Alias): version number    Source:10
 418. Name (Alias): view handler    Source:3
 419. Name (Alias): view helper    Source:13
-420. Name (Alias): viewcontroller    Source:16
+420. Name (Alias): viewcontroller    Source:25
 421. Name (Alias): virtual proxy    Source:6
 422. Name (Alias): visitor    Source:1, 6, 11, 12, 16
 423. Name (Alias): whole-part    Source:3, 6
@@ -441,4 +441,13 @@ Sources:
 13. Alur, D., Malks, D., Crupi, J., Booch, G., & Fowler, M. (2003). Core J2EE Patterns (Core Design Series): Best Practices and Design Strategies. Sun Microsystems, Inc..
 14. Toivo L. (2000). XML Design Patterns. http://www.xmlpatterns.com/.
 15. Erl, T. (2008). SOA design patterns. Pearson Education.
-16. Stack Overflow Tags
+16. Wikipedia (Curiously recurring template pattern). https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern
+17. Wikipedia (Dependency injection). https://en.wikipedia.org/wiki/Dependency_injection
+18. Wikipedia (Hierarchical model–view–controller). https://en.wikipedia.org/wiki/Hierarchical_model%E2%80%93view%E2%80%93controller
+19. Wikipedia (Model–view–presenter). https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter
+20. Wikipedia (Model–view–viewmodel). https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel
+21. Wikipedia (Multiton pattern). https://en.wikipedia.org/wiki/Multiton_pattern
+22. Wikipedia (Non-virtual interface pattern). https://en.wikipedia.org/wiki/Non-virtual_interface_pattern
+23. Selenium. https://docs.seleniumhq.org/docs/06_test_design_considerations.jsp#page-object-design-pattern
+24. Wikipedia (Post/Redirect/Get). https://en.wikipedia.org/wiki/Post/Redirect/Get
+25. Stack Overflow. https://stackoverflow.com/questions/tagged/viewcontroller
