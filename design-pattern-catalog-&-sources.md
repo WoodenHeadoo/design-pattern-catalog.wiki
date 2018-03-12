@@ -427,7 +427,7 @@ This page presents the catalog of design pattern **names (alias)** and their **s
 424. Name (Alias): wire tap    Source:7
 425. Name (Alias): wrapper facade    Source:4, 6
 
-Sources:
+**Sources**
 1. Gamma, E. (1995). Design patterns: elements of reusable object-oriented software. Pearson Education India.
 2. Fowler, M. (2002). Patterns of enterprise application architecture. Addison-Wesley Longman Publishing Co., Inc..
 3. Schmidt, D., Stal, M., Rohnert, H., & Buschmann, F. (1996). Pattern-Oriented Software Architecture, Volume 1: A System of Patterns.
