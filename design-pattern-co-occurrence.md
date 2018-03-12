@@ -1,4 +1,4 @@
-This page presents the ranked design patterns by their numbers of co-occurring design patterns and ranked co-occurring design pattern pairs.
+This page presents the **ranked design patterns** by their numbers of co-occurring design patterns and ranked co-occurring **design pattern pairs**.
 
 **Design Pattern (# co-occurring design patterns)**
 1. model view controller (85)
