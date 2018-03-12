@@ -1,4 +1,6 @@
-Design Pattern Names:
+This page presents the catalog of design pattern **names (alias)** and their **sources**.
+
+**Design Pattern Names**
 1. Name (Alias): absolute object reference    Source:8
 2. Name (Alias): abstract factory    Source:1, 6, 12, 16
 3. Name (Alias): abstract server    Source:11
