@@ -1,3 +1,5 @@
+This page presents the **profiles** of 72 topics relevant to design patterns.
+
 **1**.  
 **Summary of Topic**: MVC, MVP, MVVM usage  
 **Keywords**: model, view, control, data, class, creat, user, pattern, object, method  
