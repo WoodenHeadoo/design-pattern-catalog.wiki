@@ -22,6 +22,11 @@
 > Running async methods from contructor or propertys
 > Multiplethreading MVVM update value when Current Dispatcher is working
 > Thread issue when closing a window
+Name | Academy | score 
+- | :-: | -: 
+Harry Potter | Gryffindor| 90 
+Hermione Granger | Gryffindor | 100 
+Draco Malfoy | Slytherin | 90
 2.
 Topic Name: Hibernate entity mapping
 Keywords: entiti object class hibern load map tabl method queri work
