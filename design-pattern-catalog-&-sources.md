@@ -175,9 +175,9 @@ Design Pattern Names:
 174. Name (Alias): future    Source:6
 175. Name (Alias): gatekeeper    Source:9
 176. Name (Alias): gateway    Source:2
-177. Name (Alias): generic attribute access    Source:10
-178. Name (Alias): generic element    Source:14
-179. Name (Alias): separated interface    Source:2
+177. Name (Alias): general responsibility assignment software pattern (grasp)    Source:
+178. Name (Alias): generic attribute access    Source:10
+179. Name (Alias): generic element    Source:14
 180. Name (Alias): guaranteed delivery    Source:7
 181. Name (Alias): guarded suspension    Source:6
 182. Name (Alias): half-object plus protocol    Source:6
@@ -317,34 +317,34 @@ Design Pattern Names:
 316. Name (Alias): referenced note    Source:14
 317. Name (Alias): reflection (open implementation, meta-levelarchitecture)    Source:3, 6
 318. Name (Alias): registry    Source:2
-319. Name (Alias): related patterns    Source:13
-320. Name (Alias): reliable messaging    Source:15
-321. Name (Alias): remote facade    Source:2
-322. Name (Alias): remote procedure invocation    Source:7
-323. Name (Alias): remoting error    Source:8
-324. Name (Alias): replicated component group    Source:6
-325. Name (Alias): repository    Source:2
-326. Name (Alias): request-reply    Source:7
-327. Name (Alias): requestor    Source:6, 8
-328. Name (Alias): resequencer    Source:7
-329. Name (Alias): resource cache    Source:6
-330. Name (Alias): resource lifecycle manager    Source:5
-331. Name (Alias): resource pool    Source:6
-332. Name (Alias): result callback    Source:8
-333. Name (Alias): retry    Source:9
-334. Name (Alias): return address    Source:7
-335. Name (Alias): reusable contract    Source:15
-336. Name (Alias): reuse document types    Source:14
-337. Name (Alias): role attribute    Source:14
-338. Name (Alias): routing slip    Source:7
-339. Name (Alias): row data gateway    Source:2, 6
-340. Name (Alias): rules centralization    Source:15
-341. Name (Alias): runtime reconfiguration    Source:9
-342. Name (Alias): scatter-gather    Source:7
-343. Name (Alias): scheduler agent supervisor    Source:9
-344. Name (Alias): schema centralization    Source:15
-345. Name (Alias): selective consumer    Source:7
-346. Name (Alias): separate metadata and data    Source:14
+319. Name (Alias): reliable messaging    Source:15
+320. Name (Alias): remote facade    Source:2
+321. Name (Alias): remote procedure invocation    Source:7
+322. Name (Alias): remoting error    Source:8
+323. Name (Alias): replicated component group    Source:6
+324. Name (Alias): repository    Source:2
+325. Name (Alias): request-reply    Source:7
+326. Name (Alias): requestor    Source:6, 8
+327. Name (Alias): resequencer    Source:7
+328. Name (Alias): resource cache    Source:6
+329. Name (Alias): resource lifecycle manager    Source:5
+330. Name (Alias): resource pool    Source:6
+331. Name (Alias): result callback    Source:8
+332. Name (Alias): retry    Source:9
+333. Name (Alias): return address    Source:7
+334. Name (Alias): reusable contract    Source:15
+335. Name (Alias): reuse document types    Source:14
+336. Name (Alias): role attribute    Source:14
+337. Name (Alias): routing slip    Source:7
+338. Name (Alias): row data gateway    Source:2, 6
+339. Name (Alias): rules centralization    Source:15
+340. Name (Alias): runtime reconfiguration    Source:9
+341. Name (Alias): scatter-gather    Source:7
+342. Name (Alias): scheduler agent supervisor    Source:9
+343. Name (Alias): schema centralization    Source:15
+344. Name (Alias): selective consumer    Source:7
+345. Name (Alias): separate metadata and data    Source:14
+346. Name (Alias): separated interface    Source:2
 347. Name (Alias): sequence blocks    Source:10
 348. Name (Alias): serialized lob    Source:2
 349. Name (Alias): server request handler    Source:6, 8
