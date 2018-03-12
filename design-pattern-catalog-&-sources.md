@@ -175,7 +175,7 @@ Design Pattern Names:
 174. Name (Alias): future    Source:6
 175. Name (Alias): gatekeeper    Source:9
 176. Name (Alias): gateway    Source:2
-177. Name (Alias): general responsibility assignment software pattern (grasp)    Source:
+177. Name (Alias): general responsibility assignment software pattern (grasp)    Source:26
 178. Name (Alias): generic attribute access    Source:10
 179. Name (Alias): generic element    Source:14
 180. Name (Alias): guaranteed delivery    Source:7
@@ -451,3 +451,4 @@ Sources:
 23. Selenium. https://docs.seleniumhq.org/docs/06_test_design_considerations.jsp#page-object-design-pattern
 24. Wikipedia (Post/Redirect/Get). https://en.wikipedia.org/wiki/Post/Redirect/Get
 25. Stack Overflow. https://stackoverflow.com/questions/tagged/viewcontroller
+26.  Craig, L. (2002). Applying UML and Patterns: An Introduction to object-Oriented Analysis and Design. Prentice-Hall Inc..
