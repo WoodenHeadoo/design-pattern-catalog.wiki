@@ -1,4 +1,4 @@
-This page presents the catalog of design pattern **names (alias)** and their **sources**.
+This page presents the catalog of design pattern **names (alias)**, **ranks**, and their **sources**.
 
 **Design Pattern Name (Alias_1, Alias_2, ...) [Source_1, Source_2, ...]**  
 1. absolute object reference    [8]  
@@ -426,6 +426,220 @@ This page presents the catalog of design pattern **names (alias)** and their **s
 423. whole-part    [3, 6]  
 424. wire tap    [7]  
 425. wrapper facade    [4, 6]  
+
+**Ranked Design Pattern Name (Alias_1, Alias_2, ...) Number of Involved Question Posts in Stack Overflow**  
+1. model view controller (model-view-controller, mvc) 26414  
+2. active record 24545  
+3. model view viewmodel (model-view-viewmodel, mvvm) 22283  
+4. reflection (open implementation, meta-levelarchitecture) 19103  
+5. dependency injection 16177  
+6. iterator 9432  
+7. singleton 8127  
+8. repository 5016  
+9. factory 4536  
+10. adapter 4156  
+11. lazy loading (lazy load) 3681  
+12. state 3550  
+13. decorator 3388  
+14. observer 2507  
+15. data access object (dao) 2226  
+16. viewcontroller 2210  
+17. messaging 2076  
+18. model view presenter (model-view-presenter, mvp) 2017  
+19. future 2004  
+20. builder 1882  
+21. publish-subscribe (publish subscribe, publisher-subscriber) 1826  
+22. pipes and filters (pipeline) 1662  
+23. interceptor 1572  
+24. file transfer 1400  
+25. unit of work 1317  
+26. strategy 1299  
+27. data transfer object (dto) 1254  
+28. data mapper 1154  
+29. sharding 1144  
+30. command and query responsibility segregation (cqrs) 1125  
+31. composite 1055  
+32. visitor 1016  
+33. record set 846  
+34. command 756  
+35. throttling 570  
+36. event sourcing 553  
+37. master-slave 536  
+38. facade 532  
+39. page objects 530  
+40. single table inheritance 529  
+41. curiously recurring template pattern (crtp, f bounded polymorphism) 477  
+42. abstract factory 474  
+43. service locator 468  
+44. materialized view 442  
+45. message broker 427  
+46. factory method 423  
+47. mediator 398  
+48. bridge 382  
+49. hierarchical model view controller (hmvc) 382  
+50. domain model 370  
+51. federated identity 361  
+52. service layers 353  
+53. post/redirect/get (prg) 325  
+54. reactor 295  
+55. prototype 291  
+56. proxy 290  
+57. object id 263  
+58. template method 215  
+59. value object 214  
+60. chain of responsibility (chain-of-responsibility) 206  
+61. front controller 198  
+62. pooling 180  
+63. object pool 170  
+64. null object 139  
+65. double-checked locking (double checked locking, lock hint) 139  
+66. content negotiation 138  
+67. flyweight 136  
+68. layers 128  
+69. domain object 119  
+70. registry 98  
+71. caching 96  
+72. memento 96  
+73. double dispatch 93  
+74. class table inheritance 90  
+75. execute around object (scoped locking, synchronized block) 89  
+76. circuit breaker 87  
+77. gateway 81  
+78. general responsibility assignment software pattern (grasp) 78  
+79. explicit interface 70  
+80. page controller 68  
+81. lookup 62  
+82. interpreter 56  
+83. application controller 56  
+84. aggregator 54  
+85. fire and forget 52  
+86. message bus 49  
+87. active object (concurrent object) 49  
+88. retry 43  
+89. microkernel 41  
+90. request-reply 36  
+91. identity map 35  
+92. multiton 33  
+93. non-virtual interface (non virtual interface, nvi) 29  
+94. authorization 27  
+95. table data gateway 24  
+96. money 21  
+97. proactor 20  
+98. query object 19  
+99. invoker 19  
+100. context object 18  
+101. monostate 18  
+102. broker 17  
+103. composite view 15  
+104. extension object 12  
+105. coordinator 12  
+106. static instance 11  
+107. special case 11  
+108. transaction script 10  
+109. message channel 10  
+110. scatter-gather 9  
+111. blackboard 9  
+112. version number 8  
+113. business delegate 8  
+114. presentation-abstraction-control (presentation abstraction control, pac) 8  
+115. splitter 7  
+116. thread-specific storage 7  
+117. activator 7  
+118. row data gateway 7  
+119. gatekeeper 6  
+120. envelope 6  
+121. consequences 6  
+122. cache-aside 6  
+123. object adapter 6  
+124. claim check 5  
+125. competing consumers 5  
+126. intercepting filter 5  
+127. common attributes 5  
+128. canonical schema 4  
+129. private class data 4  
+130. view helper 4  
+131. service to worker 4  
+132. acyclic visitor 4  
+133. routing slip 4  
+134. command processor 4  
+135. session facade 4  
+136. content enricher 4  
+137. extension interface 3  
+138. table module 3  
+139. database access layer 3  
+140. process manager 3  
+141. dispatcher view 3  
+142. object manager 3  
+143. virtual proxy 3  
+144. service facade 3  
+145. parallel design 3  
+146. leader election 3  
+147. whole-part 3  
+148. shared database 3  
+149. two step view 2  
+150. message dispatcher 2  
+151. remote facade 2  
+152. half-sync/half-async 2  
+153. return address 2  
+154. wrapper facade 2  
+155. recipient list 2  
+156. trusted subsystem 2  
+157. leasing 2  
+158. message translator 2  
+159. messaging gateway 2  
+160. guaranteed delivery 2  
+161. polling consumer 2  
+162. client proxy 2  
+163. requestor 2  
+164. brokered authentication 2  
+165. service agent 2  
+166. exception shielding 1  
+167. message store 1  
+168. content filter 1  
+169. container element 1  
+170. batch method 1  
+171. normalizer 1  
+172. ejbhomefactory 1  
+173. index table 1  
+174. service callback 1  
+175. priority queue 1  
+176. sync with server 1  
+177. serialized lob 1  
+178. monitor object (thread-safe passive object) 1  
+179. value list handler 1  
+180. messaging bridge 1  
+181. template view 1  
+182. service messaging 1  
+183. durable subscriber 1  
+184. view handler 1  
+185. functional decomposition 1  
+186. asynchronous queuing 1  
+187. event message 1  
+188. local object 1  
+189. foreign key mapping 1  
+190. resource pool 1  
+191. runtime reconfiguration 1  
+192. control bus 1  
+193. layer supertype 1  
+194. separated interface 1  
+195. command message 1  
+196. external configuration store 1  
+197. immutable value 1  
+198. concrete table inheritance 1  
+199. content-based router 1  
+200. dead letter channel 1  
+201. use xml 1  
+202. containerization 1  
+203. head-body 1  
+204. identity field 1  
+205. evictor 1  
+206. marketplace 1  
+207. business interface 1  
+208. smart proxy 1  
+209. static content hosting 1  
+210. client-dispatcher-server 1  
+
+...The rest design patterns are never mentioned in Stack Overflow  
 
 **Sources**
 1. Gamma, E. (1995). Design patterns: elements of reusable object-oriented software. Pearson Education India.
