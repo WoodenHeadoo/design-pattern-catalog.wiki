@@ -287,7 +287,7 @@ This page presents the catalog of design pattern **names (alias)**, **ranks**, a
 284. passivation    [8]  
 285. per-request instance    [8]  
 286. pessimistic offline lock    [2]  
-287. pipes and filters (pipeline)    [3, 6, 7, 9]  
+287. pipeline (pipes and filters)    [3, 6, 7, 9]  
 288. point-to-point channel    [7]  
 289. policy centralization    [15]  
 290. poll object    [8]  
@@ -449,7 +449,7 @@ This page presents the catalog of design pattern **names (alias)**, **ranks**, a
 19. future 2004  
 20. builder 1882  
 21. publish-subscribe (publish subscribe, publisher-subscriber) 1826  
-22. pipes and filters (pipeline) 1662  
+22. pipeline (pipes and filters) 1662  
 23. interceptor 1572  
 24. file transfer 1400  
 25. unit of work 1317  
