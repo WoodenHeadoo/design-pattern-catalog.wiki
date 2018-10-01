@@ -1,7 +1,7 @@
 This page presents the **profiles** of 72 topics relevant to design patterns.
 
 **1**.  
-**Summary of Topic**: MVC, MVP, MVVM usage  
+**Summary of Topic**: design MV-class (MVC, MVP, MVVM) architecture  
 **Keywords**: model, view, control, data, class, creat, user, pattern, object, method  
 **Involved Design Patterns**: model view controller, model view viewmodel, model view presenter, active record, repository  
 **Representative Posts**:  
@@ -27,7 +27,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > MVC pattern (need view object in model) (#8003489)  
   
 **2**.  
-**Summary of Topic**: injection of generics  
+**Summary of Topic**: inject dependency in generics  
 **Keywords**: class, inject, servic, control, constructor, regist, type, implement, resolv, depend  
 **Involved Design Patterns**: dependency injection, repository, model view controller, unit of work, singleton  
 **Representative Posts**:  
@@ -53,7 +53,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How can I create instance Dynamically with parameter constructor resolve using autofac DI (#28599539)  
   
 **3**.  
-**Summary of Topic**: dependency injection usage  
+**Summary of Topic**: implement dependency injection container  
 **Keywords**: class, inject, depend, object, contain, constructor, implement, instanc, servic, interfac  
 **Involved Design Patterns**: dependency injection, factory, singleton, service locator, model view viewmodel  
 **Representative Posts**:  
@@ -79,7 +79,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Dependency injection container OR passing the objects via constructor? (#39253967)  
   
 **4**.  
-**Summary of Topic**: Spring Bean injection  
+**Summary of Topic**: implement dependency injection in Spring Bean  
 **Keywords**: spring, bean, class, inject, method, annot, applic, servic, creat, xml  
 **Involved Design Patterns**: dependency injection, singleton, interceptor, data access object, model view controller  
 **Representative Posts**:  
@@ -105,7 +105,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Spring: How to create SINGLETON scoped bean dynamically? (#25130784)  
   
 **5**.  
-**Summary of Topic**: service layer  
+**Summary of Topic**: design service layer in multilayered architecture  
 **Keywords**: servic, layer, class, data, pattern, entiti, project, model, busi, applic  
 **Involved Design Patterns**: repository, model view controller, dependency injection, model view viewmodel, data transfer object  
 **Representative Posts**:  
@@ -129,35 +129,9 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Code architecture of service interface and service impl classes spring (#37541168)  
 > In a three-layered architecture, where is the DAO pattern located? (#41525193)  
 > Is the provider model using the factory pattern? (#400306)  
-  
+
 **6**.  
-**Summary of Topic**: Entity Framework Repository  
-**Keywords**: entiti, class, pattern, method, object, databas, framework, tabl, properti, creat  
-**Involved Design Patterns**: repository, unit of work, model view controller, lazy loading, reflection  
-**Representative Posts**:  
-> Get entity by type in Entity Framework (#33910991)  
-> Repository Pattern Class Generator (#38036378)  
-> Get entities by passing just the name of the entity (#12450451)  
-> Repository pattern by using entity framework (#19542268)  
-> Difference between updating an entity by using a foreign key and using the navigation properties In Entity Framework (#35018582)  
-> Navigation property Entity Framework (#42415096)  
-> How can I Get the properties of T from IQueryable&lt;T&gt;? (#25491895)  
-> Repository pattern error in db context when passing entities context (#32093060)  
-> How to create Repository Classes in MVC3 (Entity Framework)? (#17421658)  
-> Is it possible access a property (by name) from a generic entity using reflection? (#8988221)  
-> How do I make my Entity Framework based Repository Class LINQ friendly? (#9427973)  
-> Repository pattern with Entity Frameworks 4 (#3383481)  
-> entity framework returns entity without relations after inserting record (#37879738)  
-> Is Unit of Work pattern required in Entity Framework 4.0 (#6843006)  
-> Loop through all the properties of an entity object and get the corresponding value? (#31721827)  
-> Data Repository Pattern Design C# (#33844627)  
-> Create repository based on entity type (#13872963)  
-> MVC4 with EF sample code with Unit of work, generic repository pattern? (#15645948)  
-> How can I use a stored procedure + repository + unit of work patterns in Entity Framework? (#17912388)  
-> Is this a view model? (#6791639)  
-  
-**7**.  
-**Summary of Topic**: React Component  
+**Summary of Topic**: create React component class  
 **Keywords**: compon, data, view, function, updat, js, code, chang, object, call  
 **Involved Design Patterns**: model view controller, state, model view viewmodel, publish-subscribe, factory  
 **Representative Posts**:  
@@ -182,8 +156,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > React - Return function value to setState (#41965523)  
 > React - how to set same value in different states and make them work differently (#45098376)  
   
-**8**.  
-**Summary of Topic**: Java MVC  
+**7**.  
+**Summary of Topic**: use MVC architectural pattern in Java  
 **Keywords**: class, view, control, model, pattern, method, game, creat, java, object  
 **Involved Design Patterns**: model view controller, observer, state, singleton, reflection  
 **Representative Posts**:  
@@ -208,8 +182,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Java Swing MVC structure (#25308857)  
 > How to work with swing with multiple classes (#6087436)  
   
-**9**.  
-**Summary of Topic**: Hibernate entity mapping  
+**8**.  
+**Summary of Topic**: configure entity mapping in Hibernate  
 **Keywords**: entiti, object, class, hibern, load, map, tabl, method, queri, work  
 **Involved Design Patterns**: lazy loading, data access object, data transfer object, model view controller, reflection  
 **Representative Posts**:  
@@ -234,8 +208,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > NHibernate: Adding an entity to a lazy loaded many-to-many relationship (#2289173)  
 > save values from DTO object to entity in hibernate (#40587665)  
   
-**10**.  
-**Summary of Topic**: iOS ViewController  
+**9**.  
+**Summary of Topic**: use ViewController in iOS  
 **Keywords**: view, control, button, code, app, creat, navig, call, get, new  
 **Involved Design Patterns**: viewcontroller, model view controller, singleton, state, builder  
 **Representative Posts**:  
@@ -260,8 +234,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Swift: Updating a label from a second view controller (#30676847)  
 > Why can't I call a method in my View's code-behind from the view's presenter? (#1227226)  
   
-**11**.  
-**Summary of Topic**: AngularJS injector  
+**10**.  
+**Summary of Topic**: inject dependency in AngularJS  
 **Keywords**: modul, servic, angular, inject, js, error, control, app, compon, file  
 **Involved Design Patterns**: dependency injection, lazy loading, factory, model view controller, decorator  
 **Representative Posts**:  
@@ -286,8 +260,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > When to inject a SERVICE to Angular 2 Module level and App Component Level (#42694864)  
 > Angularjs Factoryname.function is not a function (#39288102)  
   
-**12**.  
-**Summary of Topic**: MVC partial view  
+**11**.  
+**Summary of Topic**: design partial view in MVC architecture  
 **Keywords**: view, page, control, file, html, js, work, code, load, creat  
 **Involved Design Patterns**: model view controller, state, lazy loading, model view viewmodel, decorator  
 **Representative Posts**:  
@@ -312,8 +286,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > call controller action from a view in php (#6132967)  
 > MVC Post Partial View Within View And Return to View With Partial View (#27986910)  
   
-**13**.  
-**Summary of Topic**: Guice dependency injection  
+**12**.  
+**Summary of Topic**: implement dependency injection with Guice or Dagger  
 **Keywords**: inject, class, guic, modul, dagger, provid, depend, instanc, object, implement  
 **Involved Design Patterns**: dependency injection, model view presenter, singleton, reflection, factory  
 **Representative Posts**:  
@@ -338,8 +312,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Dagger 2 Constructor injection in this example (#38547736)  
 > Can I use already bound instances in Guice's Module.configure()? (#5408105)  
   
-**14**.  
-**Summary of Topic**: Android Activity  
+**13**.  
+**Summary of Topic**: use Activity component in Android  
 **Keywords**: activ, android, class, app, fragment, data, method, applic, view, present  
 **Involved Design Patterns**: singleton, model view presenter, state, adapter, model view viewmodel  
 **Representative Posts**:  
@@ -364,8 +338,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Save fragments state (#46431836)  
 > Pass bundle intent in android using MVP (#41952068)  
   
-**15**.  
-**Summary of Topic**: Spring MVC  
+**14**.  
+**Summary of Topic**: configure interceptor in Spring MVC  
 **Keywords**: spring, jsp, control, xml, page, servlet, java, error, class, file  
 **Involved Design Patterns**: model view controller, interceptor, data access object, dependency injection, iterator  
 **Representative Posts**:  
@@ -390,8 +364,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > @RequestParam spring mvc not working (#42708841)  
 > How to pass an object inside a jsp page [s:iterator] to an action class? (#32422700)  
   
-**16**.  
-**Summary of Topic**: aggregates in domain model  
+**15**.  
+**Summary of Topic**: use aggregate in in Domain-Driven Design (DDD)  
 **Keywords**: event, aggreg, user, store, model, data, entiti, creat, read, domain  
 **Involved Design Patterns**: command and query responsibility segregation, event sourcing, repository, model view controller, domain model  
 **Representative Posts**:  
@@ -416,8 +390,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Can I depend on aggregate while preparing read-model (#32412820)  
 > How can I make Cirqus stop automatically creating new instances? (#32347713)  
   
-**17**.  
-**Summary of Topic**: Selenium Page Objects  
+**16**.  
+**Summary of Topic**: use Page Object Model in Selenium  
 **Keywords**: page, test, object, class, selenium, method, element, get, java, webdriv  
 **Involved Design Patterns**: page objects, reflection, factory, dependency injection, singleton  
 **Representative Posts**:  
@@ -442,8 +416,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to avoid Compound Class name error in Page Object? (#17808521)  
 > Use the value of a variable in another file (#43529936)  
   
-**18**.  
-**Summary of Topic**: Ruby on Rails SQL usage  
+**17**.  
+**Summary of Topic**: convert between SQL query and Active Record query in Ruby on Rails  
 **Keywords**: queri, activerecord, rail, get, return, model, sql, tabl, result, record  
 **Involved Design Patterns**: active record, model view controller, data mapper, iterator, builder  
 **Representative Posts**:  
@@ -468,8 +442,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to get records from one table which are not in another table's fields (3) (#43273224)  
 > Rails where LIKE and array (#19412607)  
   
-**19**.  
-**Summary of Topic**: Ruby on Rails ActiveRecord  
+**18**.  
+**Summary of Topic**: use ActiveRecord component in Ruby on Rails  
 **Keywords**: model, rail, method, object, activerecord, associ, creat, attribut, valid, save  
 **Involved Design Patterns**: active record, model view controller, single table inheritance, data mapper, observer  
 **Representative Posts**:  
@@ -494,8 +468,34 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Changing associated objects don't get save with rails model object? (#8555526)  
 > About ActiveRecord::Associations::CollectionProxy Why not has save_all method? (#26733743)  
   
+**19**.  
+**Summary of Topic**: use data access relevant design patterns in Entity Framework  
+**Keywords**: entiti, class, pattern, method, object, databas, framework, tabl, properti, creat  
+**Involved Design Patterns**: repository, unit of work, model view controller, lazy loading, reflection  
+**Representative Posts**:  
+> Get entity by type in Entity Framework (#33910991)  
+> Repository Pattern Class Generator (#38036378)  
+> Get entities by passing just the name of the entity (#12450451)  
+> Repository pattern by using entity framework (#19542268)  
+> Difference between updating an entity by using a foreign key and using the navigation properties In Entity Framework (#35018582)  
+> Navigation property Entity Framework (#42415096)  
+> How can I Get the properties of T from IQueryable&lt;T&gt;? (#25491895)  
+> Repository pattern error in db context when passing entities context (#32093060)  
+> How to create Repository Classes in MVC3 (Entity Framework)? (#17421658)  
+> Is it possible access a property (by name) from a generic entity using reflection? (#8988221)  
+> How do I make my Entity Framework based Repository Class LINQ friendly? (#9427973)  
+> Repository pattern with Entity Frameworks 4 (#3383481)  
+> entity framework returns entity without relations after inserting record (#37879738)  
+> Is Unit of Work pattern required in Entity Framework 4.0 (#6843006)  
+> Loop through all the properties of an entity object and get the corresponding value? (#31721827)  
+> Data Repository Pattern Design C# (#33844627)  
+> Create repository based on entity type (#13872963)  
+> MVC4 with EF sample code with Unit of work, generic repository pattern? (#15645948)  
+> How can I use a stored procedure + repository + unit of work patterns in Entity Framework? (#17912388)  
+> Is this a view model? (#6791639)  
+
 **20**.  
-**Summary of Topic**: Ruby on Rails model association  
+**Summary of Topic**: create association between models in Ruby on Rails  
 **Keywords**: user, model, tabl, associ, rail, mani, creat, get, relationship, way  
 **Involved Design Patterns**: active record, model view controller, single table inheritance, data mapper, data access object  
 **Representative Posts**:  
@@ -521,7 +521,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Correct naming for join model in Rails (#33114893)  
   
 **21**.  
-**Summary of Topic**: Ruby on Rails model creation  
+**Summary of Topic**: create model in Ruby on Rails  
 **Keywords**: model, user, rail, error, creat, control, get, form, view, method  
 **Involved Design Patterns**: active record, model view controller, data mapper, single table inheritance, messaging  
 **Representative Posts**:  
@@ -547,7 +547,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Rails 3 undefined method `create' for nil:NilClass error while trying create a related object (#10368667)  
   
 **22**.  
-**Summary of Topic**: database connection  
+**Summary of Topic**: make connection to database  
 **Keywords**: databas, connect, data, queri, tabl, time, creat, applic, way, rail  
 **Involved Design Patterns**: active record, materialized view, singleton, model view controller, sharding  
 **Representative Posts**:  
@@ -573,7 +573,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to implement Materialized View with MySQL? (#2534506)  
   
 **23**.  
-**Summary of Topic**: Ruby on Rails query  
+**Summary of Topic**: create query in Ruby on Rails  
 **Keywords**: user, model, queri, post, rail, get, associ, tabl, comment, tag  
 **Involved Design Patterns**: active record, model view controller, messaging, data mapper, lazy loading  
 **Representative Posts**:  
@@ -599,7 +599,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Get likes.size of all posts by user (#21174930)  
   
 **24**.  
-**Summary of Topic**: Ruby on Rails database operation  
+**Summary of Topic**: operate database in Ruby on Rails  
 **Keywords**: tabl, column, model, rail, key, databas, creat, id, name, activerecord  
 **Involved Design Patterns**: active record, model view controller, data mapper, composite, single table inheritance  
 **Representative Posts**:  
@@ -625,7 +625,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > I'm setting up ActiveRecords and I can't name a field an integer? (#35788147)  
   
 **25**.  
-**Summary of Topic**: errors in Ruby on Rails  
+**Summary of Topic**: handle errors when using Ruby on Rails  
 **Keywords**: rail, error, activerecord, databas, run, model, migrat, app, rubi, gem  
 **Involved Design Patterns**: active record, data mapper, model view controller, factory, adapter  
 **Representative Posts**:  
@@ -651,7 +651,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to create a new MySQL database with ActiveRecord in a non-rails app? (#14161229)  
   
 **26**.  
-**Summary of Topic**: Ruby on Rails categories implementation  
+**Summary of Topic**: build query in Ruby on Rails  
 **Keywords**: product, model, categori, tabl, rail, order, user, creat, item, associ  
 **Involved Design Patterns**: active record, model view controller, state, observer, data mapper  
 **Representative Posts**:  
@@ -677,7 +677,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Rails include only selected columns from relation (#32925554)  
   
 **27**.  
-**Summary of Topic**: Recordset operation  
+**Summary of Topic**: operate database with Recordset object  
 **Keywords**: recordset, tabl, data, error, databas, access, sql, record, queri, valu  
 **Involved Design Patterns**: record set, data access object, model view controller, reflection, active record  
 **Representative Posts**:  
@@ -703,7 +703,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > VB SQL UPDATE command returns error &quot;Runtime error 424: Object required.&quot; (#5785476)  
   
 **28**.  
-**Summary of Topic**: MongoDB data sharding  
+**Summary of Topic**: use sharded cluster in MongoDB  
 **Keywords**: shard, mongodb, data, server, collect, mongo, key, cluster, node, queri  
 **Involved Design Patterns**: sharding, master-slave, object id, pipeline, publish-subscribe  
 **Representative Posts**:  
@@ -729,7 +729,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > unique indexes in mongodb if we use sharding (#13757712)  
   
 **29**.  
-**Summary of Topic**: Master-Slave Replication  
+**Summary of Topic**: build replication for database  
 **Keywords**: slave, master, server, run, file, jenkin, job, configur, connect, build  
 **Involved Design Patterns**: master-slave, pipeline, bridge, message broker, file transfer  
 **Representative Posts**:  
@@ -755,7 +755,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Jenkins - Distribute same job to different slaves (#37397775)  
   
 **30**.  
-**Summary of Topic**: MongoDB ObjectID  
+**Summary of Topic**: use ObjectId in MongoDB  
 **Keywords**: objectid, id, mongodb, object, document, string, field, collect, queri, user  
 **Involved Design Patterns**: object id, active record, model view controller, reflection, iterator  
 **Representative Posts**:  
@@ -781,7 +781,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How do we resolve ex.Message = &quot;Unable to cast object of type 'MongoDB.Bson.ObjectId' to type 'MongoDB.Bson.BsonValue'.&quot;? (#33082980)  
   
 **31**.  
-**Summary of Topic**: properties access  
+**Summary of Topic**: get properties of an object  
 **Keywords**: properti, class, object, type, valu, name, method, field, string, list  
 **Involved Design Patterns**: reflection, model view controller, iterator, model view viewmodel, decorator  
 **Representative Posts**:  
@@ -807,7 +807,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Javascript reflection - get all properties of an object? (#8639010)  
   
 **32**.  
-**Summary of Topic**: generic type  
+**Summary of Topic**: get type of object, variable, or return of method  
 **Keywords**: type, method, class, generic, get, object, paramet, code, call, return  
 **Involved Design Patterns**: reflection, factory, iterator, future, dependency injection  
 **Representative Posts**:  
@@ -833,7 +833,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to find MethodInfo for a method of a generic class using strongly-typed reflection? (#15959129)  
   
 **33**.  
-**Summary of Topic**: class implementation  
+**Summary of Topic**: implement class, interface, or object  
 **Keywords**: class, method, implement, object, interfac, type, creat, pattern, base, call  
 **Involved Design Patterns**: reflection, factory, singleton, decorator, visitor  
 **Representative Posts**:  
@@ -859,7 +859,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Making a class singleton without using static method (#8602689)  
   
 **34**.  
-**Summary of Topic**: Java reflection  
+**Summary of Topic**: use reflection in Java  
 **Keywords**: class, method, java, field, object, code, call, name, valu, instanc  
 **Involved Design Patterns**: reflection, singleton, iterator, dependency injection, builder  
 **Representative Posts**:  
@@ -885,7 +885,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How can I use Java reflection to invoke a method on a reference variable? (#18215038)  
   
 **35**.  
-**Summary of Topic**: static/singleton class  
+**Summary of Topic**: use static class, object, method, or variable  
 **Keywords**: class, object, instanc, method, static, thread, pattern, code, implement, variabl  
 **Involved Design Patterns**: singleton, reflection, factory, dependency injection, double-checked locking  
 **Representative Posts**:  
@@ -911,7 +911,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Single instance of Java class (#2062520)  
   
 **36**.  
-**Summary of Topic**: class and function implementation  
+**Summary of Topic**: implement class or function  
 **Keywords**: function, class, type, implement, code, way, c, object, pattern, method  
 **Involved Design Patterns**: iterator, reflection, visitor, state, factory  
 **Representative Posts**:  
@@ -937,7 +937,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Is it possible to create a macro to implement builder pattern methods? (#38158167)  
   
 **37**.  
-**Summary of Topic**: list, array and vector operation  
+**Summary of Topic**: operate linear structure, e.g., list, array, and vector  
 **Keywords**: list, iter, code, element, valu, loop, method, object, array, return  
 **Involved Design Patterns**: iterator, reflection, future, decorator, state  
 **Representative Posts**:  
@@ -963,7 +963,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Returning values from a call method to future object (#13269469)  
   
 **38**.  
-**Summary of Topic**: Python decorated function  
+**Summary of Topic**: use decorator in Python  
 **Keywords**: function, method, class, call, code, python, work, way, object, argument  
 **Involved Design Patterns**: decorator, reflection, singleton, iterator, factory  
 **Representative Posts**:  
@@ -989,7 +989,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Python - Use decorated function in class (#24228119)  
   
 **39**.  
-**Summary of Topic**: C++ vector  
+**Summary of Topic**: use vector in C++  
 **Keywords**: vector, element, code, c, function, get, list, valu, iter, contain  
 **Involved Design Patterns**: iterator, singleton, future, state, reflection  
 **Representative Posts**:  
@@ -1015,7 +1015,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Segmentation fault when erasing last element in vector (#18029226)  
   
 **40**.  
-**Summary of Topic**: Swift singleton  
+**Summary of Topic**: implement class in Swift  
 **Keywords**: class, view, object, control, code, data, method, call, app, swift  
 **Involved Design Patterns**: singleton, viewcontroller, model view controller, model view viewmodel, observer  
 **Representative Posts**:  
@@ -1041,7 +1041,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Delegate method not called using Singleton (#47132692)  
   
 **41**.  
-**Summary of Topic**: method call in MVVM  
+**Summary of Topic**: call method from ViewModel  
 **Keywords**: view, viewmodel, call, method, applic, code, thread, window, work, updat  
 **Involved Design Patterns**: model view viewmodel, model view controller, model view presenter, singleton, observer  
 **Representative Posts**:  
@@ -1067,7 +1067,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Thread issue when closing a window (#44362326)  
   
 **42**.  
-**Summary of Topic**: PHP class  
+**Summary of Topic**: operate PHP class  
 **Keywords**: class, php, servic, control, error, call, model, method, file, function  
 **Involved Design Patterns**: dependency injection, model view controller, singleton, factory, active record  
 **Representative Posts**:  
@@ -1093,7 +1093,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Removing a class in PHP (#9499459)  
   
 **43**.  
-**Summary of Topic**: C++ iterator  
+**Summary of Topic**: use iterator in C++  
 **Keywords**: error, class, compil, function, c, get, type, follow, templat, call  
 **Involved Design Patterns**: iterator, singleton, curiously recurring template pattern, factory, future  
 **Representative Posts**:  
@@ -1119,7 +1119,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Calling member functions of objects vector (#18818842)  
   
 **44**.  
-**Summary of Topic**: event handling  
+**Summary of Topic**: use event handler  
 **Keywords**: event, class, method, pattern, object, call, implement, handler, code, subscrib  
 **Involved Design Patterns**: observer, model view viewmodel, reflection, publish-subscribe, model view controller  
 **Representative Posts**:  
@@ -1145,7 +1145,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Do adapter classes use the methods of Event classes? (#42440088)  
   
 **45**.  
-**Summary of Topic**: MVVM controls binding  
+**Summary of Topic**: bind data source object to UI control in MVVM  
 **Keywords**: bind, item, select, properti, datagrid, viewmodel, view, wpf, list, combobox  
 **Involved Design Patterns**: model view viewmodel, model view controller, reflection, model view presenter, state  
 **Representative Posts**:  
@@ -1171,7 +1171,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to get selecteditems in CheckedComboBoxEdit? (#9378285)  
   
 **46**.  
-**Summary of Topic**: MVVM properties binding  
+**Summary of Topic**: bind properties to UI controls in MVVM  
 **Keywords**: properti, bind, viewmodel, view, chang, model, button, control, valu, textbox  
 **Involved Design Patterns**: model view viewmodel, model view controller, reflection, state, model view presenter  
 **Representative Posts**:  
@@ -1197,7 +1197,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Xamarin Form: How to bind Command from ViewModel to XAML (#39381837)  
   
 **47**.  
-**Summary of Topic**: MVC view presentation  
+**Summary of Topic**: pass data of UI control (view) to controller in MVC  
 **Keywords**: view, control, valu, data, model, get, list, form, select, tabl  
 **Involved Design Patterns**: model view controller, model view viewmodel, active record, iterator, state  
 **Representative Posts**:  
@@ -1223,7 +1223,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > asp.net mvc get value from Model by Item Name (#22037328)  
   
 **48**.  
-**Summary of Topic**: Android ListView  
+**Summary of Topic**: configure ListView in Android  
 **Keywords**: listview, item, list, view, code, android, custom, imag, data, activ  
 **Involved Design Patterns**: adapter, state, lazy loading, model view viewmodel, singleton  
 **Representative Posts**:  
@@ -1249,7 +1249,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > update listview from an Array adapter (#12964045)  
   
 **49**.  
-**Summary of Topic**: WPF user controls  
+**Summary of Topic**: use user control in WPF  
 **Keywords**: view, viewmodel, window, control, button, user, wpf, usercontrol, bind, tab  
 **Involved Design Patterns**: model view viewmodel, model view controller, model view presenter, dependency injection, singleton  
 **Representative Posts**:  
@@ -1275,7 +1275,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to Pass View Constructor Parameter to View Model (#29535148)  
   
 **50**.  
-**Summary of Topic**: WPF view design  
+**Summary of Topic**: design view component in WPF  
 **Keywords**: view, viewmodel, xaml, code, class, model, wpf, creat, app, bind  
 **Involved Design Patterns**: model view viewmodel, dependency injection, reflection, model view controller, model view presenter  
 **Representative Posts**:  
@@ -1301,7 +1301,33 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to get reference to App (#18189111)  
   
 **51**.  
-**Summary of Topic**: WPF image presentation  
+**Summary of Topic**: validate the data of forms on a web page after submission  
+**Keywords**: user, page, form, control, valid, view, redirect, code, data, action  
+**Involved Design Patterns**: model view controller, post/redirect/get, state, active record, interceptor  
+**Representative Posts**:  
+> Codeigniter: Validate data before going to controller (#42002271)  
+> How can I redirect to a View in a different Solution in MVC (#35655573)  
+> how to stay on page if form validation error occurs using SpringMVC controller (#46860901)  
+> Calling ActionResult method from the View using js (#22635287)  
+> Validation shown before Click Submit button (#44878173)  
+> How redirect from controller to another controller to POST method? (#36496152)  
+> prevent double form submission on refresh (#7466330)  
+> Flash data message is not getting displayed in the view (#39765873)  
+> django check if logged in ,decorator for class_based views (#16410218)  
+> How to get data from a form in php mvc (#8222228)  
+> yii2 model validating but form not storing data in database (#32043205)  
+> When submit a form using PHP_SELF ,To which URL it will redirect ( MVC)? (#39674639)  
+> Codeigniter not calling function in form action (#29358607)  
+> Prevent login view display after login in ASP.NET MVC (#29889477)  
+> PHP MVC How to go from view back to the original controller (#31998475)  
+> input value returns when form validation runs false (#36426709)  
+> How to use form validation and session in Spring MVC (#5790843)  
+> MVC Paging: Post method instead of Get method (#37969810)  
+> ASP.net application | Ajax call not getting the controller (#44363459)  
+> Call an Action Method From View (#20403416)  
+
+**52**.  
+**Summary of Topic**: present image in WPF  
 **Keywords**: imag, code, wpf, view, bind, control, chang, properti, button, viewmodel  
 **Involved Design Patterns**: model view viewmodel, model view controller, composite, state, reflection  
 **Representative Posts**:  
@@ -1326,8 +1352,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Update property in ViewModel during DoubleAnimation in WPF (#21618446)  
 > How to have easily the source code of @property? (#19689091)  
   
-**52**.  
-**Summary of Topic**: image loading  
+**53**.  
+**Summary of Topic**: load image in view component  
 **Keywords**: imag, load, page, code, scroll, jqueri, display, data, show, view  
 **Involved Design Patterns**: lazy loading, model view controller, state, adapter, model view viewmodel  
 **Representative Posts**:  
@@ -1352,8 +1378,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Lazyloading plugin doesn't load images after scroll (#24645832)  
 > lazy loading is not working properly (#17519472)  
   
-**53**.  
-**Summary of Topic**: WPF TreeView  
+**54**.  
+**Summary of Topic**: configurate TreeView in WPF  
 **Keywords**: item, view, treeview, bind, model, viewmodel, menu, node, properti, wpf  
 **Involved Design Patterns**: model view viewmodel, model view controller, composite, lazy loading, iterator  
 **Representative Posts**:  
@@ -1378,8 +1404,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > need to create binding and pass parameter in code behind (#6570387)  
 > How to bind grid to selected tree view item in WPF (#22362672)  
   
-**54**.  
-**Summary of Topic**: errors in MVVM binding  
+**55**.  
+**Summary of Topic**: handle errors when using binding in MVVM  
 **Keywords**: bind, properti, error, target, viewmodel, window, path, type, bindingexpress, system  
 **Involved Design Patterns**: model view viewmodel, reflection, command, event sourcing, interceptor  
 **Representative Posts**:  
@@ -1404,8 +1430,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Why I can't bind the Command to the button? (#16898272)  
 > Datagrid column header button (#47209997)  
   
-**55**.  
-**Summary of Topic**: OpenGL mirror reflection  
+**56**.  
+**Summary of Topic**: implement mirror reflection in OpenGL  
 **Keywords**: shader, reflect, textur, code, line, render, opengl, posit, angl, mirror  
 **Involved Design Patterns**: reflection, pipeline, state, adapter, composite  
 **Representative Posts**:  
@@ -1430,8 +1456,8 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > OpenGL drawPixels with fragment shader (#6310261)  
 > Recursive reflectance in ray tracer not working (#29735252)  
   
-**56**.  
-**Summary of Topic**: client and server communication  
+**57**.  
+**Summary of Topic**: communicate between client and server  
 **Keywords**: messag, client, server, subscrib, queue, send, publish, servic, applic, receiv  
 **Involved Design Patterns**: messaging, publish-subscribe, message broker, observer, throttling  
 **Representative Posts**:  
@@ -1455,35 +1481,9 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > get offline messages of publisher (#13765054)  
 > Implements observer pattern on socket client server (#23855604)  
 > Receive message directly to my app ,without going to KIK API (#23009256)  
-  
-**57**.  
-**Summary of Topic**: form validation  
-**Keywords**: user, page, form, control, valid, view, redirect, code, data, action  
-**Involved Design Patterns**: model view controller, post/redirect/get, state, active record, interceptor  
-**Representative Posts**:  
-> Codeigniter: Validate data before going to controller (#42002271)  
-> How can I redirect to a View in a different Solution in MVC (#35655573)  
-> how to stay on page if form validation error occurs using SpringMVC controller (#46860901)  
-> Calling ActionResult method from the View using js (#22635287)  
-> Validation shown before Click Submit button (#44878173)  
-> How redirect from controller to another controller to POST method? (#36496152)  
-> prevent double form submission on refresh (#7466330)  
-> Flash data message is not getting displayed in the view (#39765873)  
-> django check if logged in ,decorator for class_based views (#16410218)  
-> How to get data from a form in php mvc (#8222228)  
-> yii2 model validating but form not storing data in database (#32043205)  
-> When submit a form using PHP_SELF ,To which URL it will redirect ( MVC)? (#39674639)  
-> Codeigniter not calling function in form action (#29358607)  
-> Prevent login view display after login in ASP.NET MVC (#29889477)  
-> PHP MVC How to go from view back to the original controller (#31998475)  
-> input value returns when form validation runs false (#36426709)  
-> How to use form validation and session in Spring MVC (#5790843)  
-> MVC Paging: Post method instead of Get method (#37969810)  
-> ASP.net application | Ajax call not getting the controller (#44363459)  
-> Call an Action Method From View (#20403416)  
-  
+
 **58**.  
-**Summary of Topic**: MVC routing  
+**Summary of Topic**: implement URL routing in MVC  
 **Keywords**: control, php, url, rout, view, page, file, modul, action, call  
 **Involved Design Patterns**: model view controller, hierarchical model view controller, front controller, decorator, state  
 **Representative Posts**:  
@@ -1509,7 +1509,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > difference between URL rewriting and URL routing mvc (#31221602)  
   
 **59**.  
-**Summary of Topic**: HTTP request and get  
+**Summary of Topic**: get response of web request  
 **Keywords**: request, get, control, method, call, json, respons, return, api, servic  
 **Involved Design Patterns**: model view controller, interceptor, reflection, factory, content negotiation  
 **Representative Posts**:  
@@ -1535,7 +1535,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > HTTP interceptor headers (#47451175)  
   
 **60**.  
-**Summary of Topic**: file transfer  
+**Summary of Topic**: transfer file between servers  
 **Keywords**: file, server, code, send, work, transfer, client, upload, download, android  
 **Involved Design Patterns**: file transfer, model view controller, messaging, adapter, pipeline  
 **Representative Posts**:  
@@ -1561,7 +1561,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to send file from one server to another using ajax andJava? (#45790169)  
   
 **61**.  
-**Summary of Topic**: user authentication  
+**Summary of Topic**: send and get session data for authentication  
 **Keywords**: user, applic, authent, web, server, login, net, app, servic, page  
 **Involved Design Patterns**: model view controller, federated identity, state, throttling, singleton  
 **Representative Posts**:  
@@ -1587,7 +1587,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How can I get type of external login provider from authenticated user in ASP.MVC 4? (#13956084)  
   
 **62**.  
-**Summary of Topic**: implementation, example and comparison of design pattern  
+**Summary of Topic**: implement, compare, and give examples of design patterns  
 **Keywords**: pattern, class, design, object, method, implement, exampl, like, differ, creat  
 **Involved Design Patterns**: factory, strategy, singleton, decorator, builder  
 **Representative Posts**:  
@@ -1613,7 +1613,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Design Singleton Pattern - Constructor (#31632958)  
   
 **63**.  
-**Summary of Topic**: experience of using design pattern  
+**Summary of Topic**: talk about experience of using design patterns  
 **Keywords**: pattern, applic, framework, net, design, code, project, develop, web, implement  
 **Involved Design Patterns**: model view controller, model view viewmodel, dependency injection, model view presenter, repository  
 **Representative Posts**:  
@@ -1639,7 +1639,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > What is the diffrence between design Pattern and Framework? (#18094519)  
   
 **64**.  
-**Summary of Topic**: thread scheduling  
+**Summary of Topic**: schedule thread and task  
 **Keywords**: thread, call, code, method, run, return, execut, task, time, result  
 **Involved Design Patterns**: future, singleton, throttling, iterator, reactor  
 **Representative Posts**:  
@@ -1665,7 +1665,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > How to use invokeAll() to let all thread pool do their task? (#18202388)  
   
 **65**.  
-**Summary of Topic**: assembly loading  
+**Summary of Topic**: load and use assembly  
 **Keywords**: assembl, load, class, dll, code, method, type, project, file, net  
 **Involved Design Patterns**: reflection, model view controller, dependency injection, model view viewmodel, singleton  
 **Representative Posts**:  
@@ -1691,7 +1691,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Check if assembly has been loaded (#26349267)  
   
 **66**.  
-**Summary of Topic**: file read/write  
+**Summary of Topic**: read and write file  
 **Keywords**: file, line, code, output, read, string, way, xml, function, data  
 **Involved Design Patterns**: iterator, pipeline, reflection, model view controller, builder  
 **Representative Posts**:  
@@ -1717,7 +1717,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Input string tokens from text file's lines into array, then output as collection of arrays (#45850277)  
   
 **67**.  
-**Summary of Topic**: unit test  
+**Summary of Topic**: unit test for class with Mock  
 **Keywords**: test, class, unit, method, mock, code, call, creat, object, implement  
 **Involved Design Patterns**: dependency injection, reflection, repository, model view controller, singleton  
 **Representative Posts**:  
@@ -1743,7 +1743,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Unit test with Moq (#8059865)  
   
 **68**.  
-**Summary of Topic**: Java class file operation  
+**Summary of Topic**: get the content of a Java class from JAR file  
 **Keywords**: class, java, file, jar, project, load, kage, error, method, run  
 **Involved Design Patterns**: reflection, dependency injection, builder, singleton, model view controller  
 **Representative Posts**:  
@@ -1769,7 +1769,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Class not found exception using reflection on class saved in device on Android (#47614239)  
   
 **69**.  
-**Summary of Topic**: date/time processing  
+**Summary of Topic**: get or process date/time data  
 **Keywords**: date, time, day, rail, queri, format, valu, field, record, month  
 **Involved Design Patterns**: active record, model view controller, model view viewmodel, data mapper, iterator  
 **Representative Posts**:  
@@ -1795,7 +1795,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > codeigniter : Getting data posted in between two dates (#4875668)  
   
 **70**.  
-**Summary of Topic**: errors and exceptions  
+**Summary of Topic**: handle errors and exceptions  
 **Keywords**: error, type, system, code, object, model, method, except, view, class  
 **Involved Design Patterns**: model view controller, reflection, model view viewmodel, repository, dependency injection  
 **Representative Posts**:  
@@ -1821,7 +1821,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > MVC 4 error for object referance (#28409746)  
   
 **71**.  
-**Summary of Topic**: data processing in machine learning  
+**Summary of Topic**: process data set in machine learning  
 **Keywords**: data, featur, code, column, model, transform, error, step, predict, follow  
 **Involved Design Patterns**: pipeline, iterator, pooling, state, model view controller  
 **Representative Posts**:  
@@ -1847,7 +1847,7 @@ This page presents the **profiles** of 72 topics relevant to design patterns.
 > Scala: I have a Set[X] and function (X) =&gt; Future[Y] and want to output a Future[Map[X, Y]] (#21365242)  
   
 **72**.  
-**Summary of Topic**: pipeline of MIPS architecture  
+**Summary of Topic**: use pipeline in MIPS architecture  
 **Keywords**: instruct, stage, cycl, execut, mip, branch, time, regist, stall, data  
 **Involved Design Patterns**: pipeline, microkernel, state, messaging, model view controller  
 **Representative Posts**:  
